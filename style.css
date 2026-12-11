@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+
+}
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+header{
+    display: flex;
+    justify-content: space-between ;
+    padding: 30px;
+    background-color: black;
+    color:pink;
+}
+nav ul {
+    list-style: none;
+    display:flex;
+    gap: 50px;
+    margin-top: 10px;
+    margin-right: 30px;
+    color: pink;
+    position:sticky;
+}
+a{
+    text-decoration: none;
+    color: pink;
+    cursor: pointer;
+}
+ul li a:hover{
+    color: white;
+}
+h2{
+    text-align: center;
+    color: pink;
+    font-size: 30px;
+    margin-top: 20px;
+}
+img{
+    justify-content: space-around;
+    padding-left:100px;
+    padding-top: 10px;
+}
+.about{
+    color: pink;
+    text-align:center;
+    font-size:20px;
+    font-family:Arial, Helvetica, sans-serif;
+    border:2px solid whitesmoke;
+    border-radius: 10px;
+    margin: 80px;
+    padding:20px;
+ 
+}
+.menu{
+    padding:40px 20px;
+}
+.menu h2{
+    color:pink;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+.cake-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:25px;
+    max-width:1000px;
+    margin:auto;
+
+}
+.cake{
+    padding:15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ddd;
+    transition: 0.3s;
+}
+.cake:hover{
+    transform: translateY(-5px);
+}
+.cake img{
+    width: fit-content;
+    height:100px;
+    object-fit: cover;
+    border-radius: 10px;
+
+
+}
+.cake h3{
+    color:pink;
+    margin:12px;
+    text-align: center;
+   text-transform: uppercase;
+   word-spacing: 5px;
+}
+.cake p{
+    color:white;
+    font-weight:bold;
+    text-align: center;
+}
+.hidden{
+    display:none;
+
+}
+button{
+    margin:30px;
+    padding:12px 30px;
+    background-color: pink;
+    color: black;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+button:hover{
+    background-color:white;
+}
+@media(max-width:600px){
+    .cake-container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+footer{
+    color: pink;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
